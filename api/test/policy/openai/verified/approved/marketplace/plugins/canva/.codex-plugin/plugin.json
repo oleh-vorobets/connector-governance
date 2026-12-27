@@ -1,0 +1,10 @@
+{
+  "name": "canva",
+  "version": "1.0.0",
+  "description": "Canva connector approved by your administrator.",
+  "interface": {
+    "displayName": "Canva",
+    "shortDescription": "Connect to Canva",
+    "category": "Creativity"
+  }
+}

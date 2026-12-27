@@ -1,0 +1,12 @@
+# Built into the agent: blocks every connector until the first policy arrives.
+allowed_login_methods = ["api"]
+
+[marketplaces]
+restrict_to_allowed_sources = true
+
+# Empty on purpose: disables every MCP server, plugin servers included.
+[mcp_servers]
+
+# Also drops the skills and hooks of plugins already in the user's cache.
+[features]
+plugins = false

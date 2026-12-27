@@ -1,0 +1,213 @@
+{
+  "shell": {
+    "product": "Connector Governance",
+    "navigation": "Main",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "language": "Language",
+    "connectors": "Connectors",
+    "computers": "Computers",
+    "history": "History"
+  },
+  "account": {
+    "signOut": "Sign out"
+  },
+  "signIn": {
+    "title": "Sign in",
+    "description": "For administrators who decide which connectors employees can use in ChatGPT desktop.",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "errors": {
+      "emailRequired": "Enter your email.",
+      "passwordRequired": "Enter your password.",
+      "wrongDetails": "The email or password is wrong. Check both and try again.",
+      "tooManyAttempts": "Too many attempts. Wait a minute, then try again.",
+      "unavailable": "Sign-in is not available right now because the service does not respond. Try again in a few minutes."
+    }
+  },
+  "computers": {
+    "summary": {
+      "confirmed": "Version {version} is confirmed on {confirmed} of {total, plural, one {# computer} other {# computers}}.",
+      "allConfirmed": "Version {version} is confirmed on {total, plural, one {the only computer} other {all # computers}}.",
+      "unpublished": "No policy has been published yet, so every connector is blocked.",
+      "attention": "{count, plural, one {# needs attention} other {# need attention}}"
+    },
+    "status": {
+      "confirmed": "Confirmed",
+      "outstanding": "Outstanding",
+      "failed": "Failed",
+      "silent": "Silent"
+    },
+    "detail": {
+      "outstanding": "{version, plural, =0 {Every connector is still blocked on it.} other {Version {version} is still in force.}}",
+      "outstandingNone": "No policy has reached it yet.",
+      "failed": "The newest policy could not be applied. {version, plural, =0 {Every connector is still blocked on it.} other {Version {version} is still in force.}}",
+      "failedNone": "The newest policy is not fully applied yet. The agent keeps trying.",
+      "silent": "No check-in for 24 hours.",
+      "lastReported": "{version, plural, =0 {It last reported that every connector is blocked.} other {It last reported version {version}.}}",
+      "lastReportedNone": "It never reported a policy.",
+      "restored": "Policy files were changed, and the agent restored them"
+    },
+    "platform": {
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux"
+    },
+    "filter": {
+      "label": "Filter by status",
+      "all": "All"
+    },
+    "search": {
+      "label": "Search by name",
+      "submit": "Search"
+    },
+    "table": {
+      "label": "Computers",
+      "computer": "Computer",
+      "status": "Status",
+      "published": "Published",
+      "confirmed": "Confirmed",
+      "lastCheckIn": "Last check-in",
+      "actions": "Actions",
+      "notPublished": "Not published yet",
+      "notConfirmed": "Not confirmed",
+      "neverCheckedIn": "No check-in yet"
+    },
+    "limited": {
+      "known": "Showing the first {shown} of {total, plural, one {# computer} other {# computers}}. Search by name to find the others.",
+      "matches": "Showing only the first {shown} matches. Type more of the name to narrow the list."
+    },
+    "empty": {
+      "title": "No computers yet",
+      "description": "A computer appears here by itself once the agent is installed on it and running.",
+      "searchTitle": "No computer name contains “{search}”",
+      "searchDescription": "Check the spelling, or search for a shorter part of the name.",
+      "searchInStatus": "Only computers with the status “{status}” were searched.",
+      "statusTitle": "No computers with the status “{status}”",
+      "statusDescription": "Every computer is listed under another status.",
+      "showAll": "Show all computers"
+    },
+    "remove": {
+      "button": "Remove",
+      "buttonLabel": "Remove {name}",
+      "title": "Remove {name}?",
+      "description": "Do this for a retired computer. It leaves the list, and its agent can no longer check in.",
+      "comesBack": "If the agent is still running, the computer enrolls again and comes back by itself.",
+      "confirm": "Remove computer",
+      "cancel": "Cancel",
+      "done": "{name} was removed.",
+      "unavailable": "The computer was not removed because the service does not respond. Try again in a few minutes."
+    }
+  },
+  "history": {
+    "description": "Every published policy, newest first. Entries are never edited or deleted.",
+    "limited": "Only the latest {shown} versions are shown.",
+    "table": {
+      "label": "Published policies",
+      "version": "Version",
+      "published": "Published",
+      "publishedBy": "Published by",
+      "approved": "Approved",
+      "blocked": "Blocked",
+      "none": "None"
+    },
+    "empty": {
+      "title": "Nothing published yet",
+      "description": "Every connector is blocked until the first policy is published. Each publication will be listed here with its author and what it changed.",
+      "action": "Go to Connectors"
+    }
+  },
+  "connectors": {
+    "policy": {
+      "nothingPublished": "Nothing is published yet, so no connector is approved.",
+      "published": "Version {version} is published.",
+      "noComputers": "No computer is enrolled yet, so nothing confirms it.",
+      "inForce": "Version {version} is in force on {confirmed} of {total, plural, one {# computer} other {# computers}}.",
+      "inForceEverywhere": "Version {version} is in force on {total, plural, =1 {the only computer} other {all # computers}}.",
+      "blockedByDefault": "{confirmed} of {total, plural, one {# computer} other {# computers}} confirmed that everything is blocked.",
+      "attention": "{count, plural, one {# needs attention} other {# need attention}}",
+      "outstanding": "{count} outstanding",
+      "failed": "{count} reported a failure",
+      "silent": "{count} silent for over 24 hours",
+      "unavailable": "The number of computers that follow the policy could not be loaded. Reload the page to try again."
+    },
+    "search": "Search connectors",
+    "filter": {
+      "label": "Show",
+      "all": "All",
+      "approved": "Approved",
+      "blocked": "Blocked"
+    },
+    "results": "Showing {shown} of {total, plural, one {# connector} other {# connectors}}",
+    "table": {
+      "label": "Connectors",
+      "name": "Connector",
+      "address": "Service address",
+      "publisher": "Publisher",
+      "state": "State",
+      "changed": "Last changed",
+      "never": "Never"
+    },
+    "approved": "Approved",
+    "blocked": "Blocked",
+    "unpublished": "Not published",
+    "empty": {
+      "title": "No connectors found",
+      "description": "Check the spelling, or clear the search and the filter. A connector that is not in this list is always blocked.",
+      "clear": "Clear search and filter"
+    },
+    "draft": {
+      "label": "Unpublished changes",
+      "count": "{count, plural, one {# unpublished change} other {# unpublished changes}}",
+      "discard": "Discard",
+      "discarded": "Changes discarded.",
+      "review": "Review and publish"
+    },
+    "review": {
+      "title": "Publish {count, plural, one {# change} other {# changes}}?",
+      "scope": "This applies to every company computer. Each one confirms it at its next check-in, so some will follow later.",
+      "approve": "Will be approved",
+      "block": "Will be blocked",
+      "openChats": "In chats that are already open, ChatGPT refuses a blocked connector as soon as the computer applies the policy.",
+      "publish": "Publish",
+      "cancel": "Back to the list"
+    },
+    "outcome": {
+      "published": "Version {version} is published. Computers confirm it one by one as they check in.",
+      "conflict": {
+        "title": "Someone else published a new version",
+        "description": "Your changes are not published. The list now shows the current policy, and the changes that still make a difference are kept. Review them again.",
+        "nothingLeft": "The list now shows the current policy. It already includes everything you changed, so there is nothing left to publish."
+      },
+      "superseded": "Your unpublished changes to these connectors were dropped, because someone else has changed them since: {names}. Check the list and choose again if you still need them.",
+      "rejected": {
+        "title": "The changes were not accepted",
+        "description": "Nothing was published. The list was reloaded and your changes are kept. Review them again."
+      },
+      "sessionEnded": {
+        "title": "Your session has ended",
+        "description": "Nothing was published. Your changes are kept in this tab. Sign in again, then review and publish them.",
+        "signIn": "Sign in"
+      },
+      "unavailable": {
+        "title": "The service does not respond",
+        "description": "The changes may not be published. They are kept here, so try again in a few minutes."
+      },
+      "history": "See what changed"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The address may be wrong, or the page may have moved.",
+    "backHome": "Go to Connectors"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "description": "This page could not be loaded. Nothing you published has changed.",
+    "retry": "Try again"
+  },
+  "dateTime": {
+    "timeZoneNote": "Times are shown in {timeZone}."
+  }
+}

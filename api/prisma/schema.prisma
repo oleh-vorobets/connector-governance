@@ -1,0 +1,91 @@
+generator client {
+  provider            = "prisma-client"
+  output              = "../src/generated/prisma"
+  moduleFormat        = "esm"
+  importFileExtension = "js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Administrator {
+  id           String                 @id @db.Uuid
+  email        String                 @unique
+  passwordHash String                 @map("password_hash")
+  createdAt    DateTime               @map("created_at") @db.Timestamptz(3)
+  sessions     AdministratorSession[]
+
+  @@map("administrators")
+}
+
+model AdministratorSession {
+  id                String        @id @db.Uuid
+  administratorId   String        @map("administrator_id") @db.Uuid
+  administrator     Administrator @relation(fields: [administratorId], references: [id], onDelete: Cascade)
+  tokenHash         String        @unique @map("token_hash")
+  previousTokenHash String?       @unique @map("previous_token_hash")
+  rotation          Int
+  rotatedAt         DateTime      @map("rotated_at") @db.Timestamptz(3)
+  expiresAt         DateTime      @map("expires_at") @db.Timestamptz(3)
+  revokedAt         DateTime?     @map("revoked_at") @db.Timestamptz(3)
+
+  @@index([administratorId])
+  @@map("administrator_sessions")
+}
+
+model PolicyVersion {
+  version              Int            @id
+  publishedAt          DateTime       @map("published_at") @db.Timestamptz(3)
+  publishedBy          String         @map("published_by")
+  approvedConnectorIds String[]       @map("approved_connector_ids")
+  changes              PolicyChange[]
+
+  @@map("policy_versions")
+}
+
+model PolicyChange {
+  version       Int
+  policy        PolicyVersion @relation(fields: [version], references: [version], onDelete: Restrict)
+  connectorId   String        @map("connector_id")
+  connectorName String        @map("connector_name")
+  approved      Boolean
+
+  @@id([version, connectorId])
+  @@index([connectorId, version(sort: Desc)])
+  @@map("policy_changes")
+}
+
+enum Platform {
+  windows
+  macos
+  linux
+
+  @@map("platform")
+}
+
+enum CheckInFailure {
+  write_failed
+  invalid_policy
+
+  @@map("check_in_failure")
+}
+
+model Computer {
+  id                 String          @id @db.Uuid
+  machineId          String          @unique @map("machine_id")
+  credentialHash     String          @unique @map("credential_hash")
+  name               String
+  platform           Platform
+  agentVersion       String          @map("agent_version")
+  enrolledAt         DateTime        @map("enrolled_at") @db.Timestamptz(3)
+  lastCheckInAt      DateTime?       @map("last_check_in_at") @db.Timestamptz(3)
+  appliedVersion     Int?            @map("applied_version")
+  appliedDigest      String?         @map("applied_digest")
+  confirmedAt        DateTime?       @map("confirmed_at") @db.Timestamptz(3)
+  failure            CheckInFailure?
+  restoredAt         DateTime?       @map("restored_at") @db.Timestamptz(3)
+  reportedRestoredAt DateTime?       @map("reported_restored_at") @db.Timestamptz(3)
+
+  @@map("computers")
+}

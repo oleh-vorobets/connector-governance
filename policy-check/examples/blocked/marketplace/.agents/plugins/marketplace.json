@@ -1,0 +1,7 @@
+{
+  "name": "approved",
+  "interface": {
+    "displayName": "Approved connectors"
+  },
+  "plugins": []
+}

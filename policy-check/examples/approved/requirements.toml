@@ -1,0 +1,37 @@
+allowed_login_methods = ["api"]
+
+[marketplaces]
+restrict_to_allowed_sources = true
+
+[marketplaces.allowed_sources.approved]
+source = "local"
+path = "/etc/codex/marketplace"
+
+# Stops a blocked connector in chats that were already open. The agent reads the next line.
+# connector-agent allows: mcp__slack__ mcp__figma__ mcp__canva__
+[hooks]
+managed_dir = "/usr/local/sbin"
+
+[[hooks.PreToolUse]]
+matcher = "^mcp__"
+
+[[hooks.PreToolUse.hooks]]
+type = "command"
+command = "\"/usr/local/sbin/connector-agent\" hook"
+timeout = 10
+
+# Placeholder: matches nothing, so hand-added servers are off. Must not be an empty table.
+[mcp_servers.none-approved]
+identity = { url = "https://blocked.invalid/" }
+
+[features]
+hooks = true
+
+[plugins."slack@approved".mcp_servers.slack]
+identity = { url = "https://mcp.slack.com/mcp" }
+
+[plugins."figma@approved".mcp_servers.figma]
+identity = { url = "https://mcp.figma.com/mcp" }
+
+[plugins."canva@approved".mcp_servers.canva]
+identity = { url = "https://mcp.canva.com/mcp" }

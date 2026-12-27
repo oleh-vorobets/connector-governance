@@ -1,0 +1,934 @@
+{
+  "openapi": "3.0.0",
+  "paths": {
+    "/auth/login": {
+      "post": {
+        "operationId": "AuthController_login",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TokenPairResponseDto"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The body has the wrong shape"
+          },
+          "401": {
+            "description": "Wrong email or password"
+          },
+          "429": {
+            "description": "Too many attempts"
+          }
+        },
+        "tags": [
+          "Auth"
+        ]
+      }
+    },
+    "/auth/refresh": {
+      "post": {
+        "operationId": "AuthController_refresh",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshTokenDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TokenPairResponseDto"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The body has the wrong shape"
+          },
+          "401": {
+            "description": "The session is over"
+          }
+        },
+        "tags": [
+          "Auth"
+        ]
+      }
+    },
+    "/auth/logout": {
+      "post": {
+        "operationId": "AuthController_logout",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshTokenDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Signed out, or nothing to sign out"
+          },
+          "400": {
+            "description": "The body has the wrong shape"
+          }
+        },
+        "tags": [
+          "Auth"
+        ]
+      }
+    },
+    "/auth/me": {
+      "get": {
+        "operationId": "AuthController_me",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdministratorResponseDto"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Not signed in"
+          }
+        },
+        "tags": [
+          "Auth"
+        ]
+      }
+    },
+    "/health": {
+      "get": {
+        "operationId": "HealthController_check",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HealthResponseDto"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "Health"
+        ]
+      }
+    },
+    "/connectors": {
+      "get": {
+        "operationId": "PolicyController_connectors",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ConnectorResponseDto"
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Not signed in"
+          }
+        },
+        "tags": [
+          "Policy"
+        ]
+      }
+    },
+    "/policy": {
+      "get": {
+        "operationId": "PolicyController_current",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PolicyResponseDto"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Not signed in"
+          }
+        },
+        "tags": [
+          "Policy"
+        ]
+      },
+      "post": {
+        "operationId": "PolicyController_publish",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublishPolicyDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PolicyResponseDto"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The body has the wrong shape"
+          },
+          "401": {
+            "description": "Not signed in"
+          },
+          "409": {
+            "description": "basedOnVersion is no longer current"
+          },
+          "422": {
+            "description": "Unknown connector, or nothing would change"
+          }
+        },
+        "tags": [
+          "Policy"
+        ]
+      }
+    },
+    "/history": {
+      "get": {
+        "operationId": "PolicyController_history",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/HistoryEntryResponseDto"
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Not signed in"
+          }
+        },
+        "tags": [
+          "Policy"
+        ]
+      }
+    },
+    "/agent/enroll": {
+      "post": {
+        "operationId": "AgentController_enroll",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EnrollDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EnrollmentResponseDto"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The body has the wrong shape"
+          },
+          "401": {
+            "description": "Wrong enrollment key"
+          },
+          "429": {
+            "description": "Too many requests"
+          }
+        },
+        "tags": [
+          "Agent"
+        ]
+      }
+    },
+    "/agent/check-in": {
+      "post": {
+        "operationId": "AgentController_checkIn",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CheckInDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CheckInResponseDto"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The body has the wrong shape"
+          },
+          "401": {
+            "description": "Unknown credential"
+          },
+          "429": {
+            "description": "Too many requests"
+          }
+        },
+        "tags": [
+          "Agent"
+        ]
+      }
+    },
+    "/computers": {
+      "get": {
+        "operationId": "ComputersController_list",
+        "parameters": [
+          {
+            "name": "status",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "confirmed",
+                "outstanding",
+                "failed",
+                "silent"
+              ]
+            }
+          },
+          {
+            "name": "search",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "maxLength": 255,
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComputersResponseDto"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Unknown filter"
+          },
+          "401": {
+            "description": "Not signed in"
+          }
+        },
+        "tags": [
+          "Computers"
+        ]
+      }
+    },
+    "/computers/{id}": {
+      "delete": {
+        "operationId": "ComputersController_remove",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Removed"
+          },
+          "401": {
+            "description": "Not signed in"
+          },
+          "404": {
+            "description": "No such computer"
+          }
+        },
+        "tags": [
+          "Computers"
+        ]
+      }
+    }
+  },
+  "info": {
+    "title": "API",
+    "description": "",
+    "version": "1.0.0",
+    "contact": {}
+  },
+  "tags": [],
+  "servers": [],
+  "components": {
+    "schemas": {
+      "LoginDto": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string"
+          },
+          "password": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "email",
+          "password"
+        ]
+      },
+      "TokenPairResponseDto": {
+        "type": "object",
+        "properties": {
+          "accessToken": {
+            "type": "string"
+          },
+          "refreshToken": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "accessToken",
+          "refreshToken"
+        ]
+      },
+      "RefreshTokenDto": {
+        "type": "object",
+        "properties": {
+          "refreshToken": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "refreshToken"
+        ]
+      },
+      "AdministratorResponseDto": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "email"
+        ]
+      },
+      "HealthResponseDto": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "ok"
+            ]
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "ConnectorResponseDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "example": "slack"
+          },
+          "name": {
+            "type": "string"
+          },
+          "publisher": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "address": {
+            "type": "string",
+            "example": "https://mcp.slack.com/mcp"
+          },
+          "approved": {
+            "type": "boolean"
+          },
+          "changedAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "publisher",
+          "category",
+          "summary",
+          "address",
+          "approved",
+          "changedAt"
+        ]
+      },
+      "PolicyResponseDto": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "integer"
+          },
+          "publishedAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "publishedBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "approvedConnectorIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "version",
+          "publishedAt",
+          "publishedBy",
+          "approvedConnectorIds"
+        ]
+      },
+      "PublishPolicyDto": {
+        "type": "object",
+        "properties": {
+          "basedOnVersion": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "approvedConnectorIds": {
+            "maxItems": 1000,
+            "description": "The whole new set",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "basedOnVersion",
+          "approvedConnectorIds"
+        ]
+      },
+      "ChangedConnectorDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string",
+            "description": "The name when this version was published"
+          }
+        },
+        "required": [
+          "id",
+          "name"
+        ]
+      },
+      "HistoryEntryResponseDto": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "integer"
+          },
+          "publishedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "publishedBy": {
+            "type": "string"
+          },
+          "approved": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ChangedConnectorDto"
+            }
+          },
+          "blocked": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ChangedConnectorDto"
+            }
+          }
+        },
+        "required": [
+          "version",
+          "publishedAt",
+          "publishedBy",
+          "approved",
+          "blocked"
+        ]
+      },
+      "EnrollDto": {
+        "type": "object",
+        "properties": {
+          "enrollmentKey": {
+            "type": "string"
+          },
+          "machineId": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 255
+          },
+          "platform": {
+            "type": "string",
+            "enum": [
+              "windows",
+              "macos",
+              "linux"
+            ]
+          },
+          "agentVersion": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 32
+          }
+        },
+        "required": [
+          "enrollmentKey",
+          "machineId",
+          "name",
+          "platform",
+          "agentVersion"
+        ]
+      },
+      "EnrollmentResponseDto": {
+        "type": "object",
+        "properties": {
+          "computerId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "credential": {
+            "type": "string",
+            "description": "Shown once"
+          }
+        },
+        "required": [
+          "computerId",
+          "credential"
+        ]
+      },
+      "CheckInDto": {
+        "type": "object",
+        "properties": {
+          "agentVersion": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 32
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 255
+          },
+          "appliedVersion": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 2147483647,
+            "nullable": true
+          },
+          "appliedDigest": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "nullable": true,
+            "description": "The digest that came with the applied policy"
+          },
+          "failure": {
+            "type": "string",
+            "enum": [
+              "write_failed",
+              "invalid_policy"
+            ],
+            "nullable": true
+          },
+          "restoredAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          }
+        },
+        "required": [
+          "agentVersion",
+          "name",
+          "appliedVersion",
+          "appliedDigest",
+          "failure",
+          "restoredAt"
+        ]
+      },
+      "PolicyFileDto": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "example": "requirements.toml"
+          },
+          "contents": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "contents"
+        ]
+      },
+      "PolicyDeliveryDto": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "integer"
+          },
+          "digest": {
+            "type": "string",
+            "description": "SHA-256 of the files, in lowercase hex"
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PolicyFileDto"
+            }
+          }
+        },
+        "required": [
+          "version",
+          "digest",
+          "files"
+        ]
+      },
+      "CheckInResponseDto": {
+        "type": "object",
+        "properties": {
+          "policy": {
+            "nullable": true,
+            "description": "Null when the computer already has the current files",
+            "type": "object",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PolicyDeliveryDto"
+              }
+            ]
+          },
+          "checkInSeconds": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "policy",
+          "checkInSeconds"
+        ]
+      },
+      "ComputerCountsDto": {
+        "type": "object",
+        "properties": {
+          "confirmed": {
+            "type": "integer"
+          },
+          "outstanding": {
+            "type": "integer"
+          },
+          "failed": {
+            "type": "integer"
+          },
+          "silent": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "confirmed",
+          "outstanding",
+          "failed",
+          "silent"
+        ]
+      },
+      "ComputerDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "name": {
+            "type": "string"
+          },
+          "platform": {
+            "type": "string",
+            "enum": [
+              "windows",
+              "macos",
+              "linux"
+            ]
+          },
+          "agentVersion": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "outstanding",
+              "failed",
+              "silent"
+            ]
+          },
+          "appliedVersion": {
+            "type": "integer",
+            "nullable": true
+          },
+          "confirmedAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "lastCheckInAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "enrolledAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "restoredAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "platform",
+          "agentVersion",
+          "status",
+          "appliedVersion",
+          "confirmedAt",
+          "lastCheckInAt",
+          "enrolledAt",
+          "restoredAt"
+        ]
+      },
+      "ComputersResponseDto": {
+        "type": "object",
+        "properties": {
+          "policyVersion": {
+            "type": "integer"
+          },
+          "counts": {
+            "description": "Over all computers, whatever the filter",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ComputerCountsDto"
+              }
+            ]
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ComputerDto"
+            }
+          }
+        },
+        "required": [
+          "policyVersion",
+          "counts",
+          "items"
+        ]
+      }
+    }
+  }
+}

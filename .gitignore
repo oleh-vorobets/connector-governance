@@ -1,0 +1,52 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# Build output, caches, coverage
+dist/
+build/
+.next/
+.turbo/
+.cache/
+coverage/
+playwright-report/
+test-results/
+next-env.d.ts
+*.tsbuildinfo
+
+# Prisma client, generated on install
+src/generated/
+
+# Logs
+*.log
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Claude Code: personal settings and worktrees
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md
+
+# Impeccable: local state (its design.json and config.json are meant to be committed)
+.impeccable/config.local.json
+.impeccable/live/*
+!.impeccable/live/config.json
+**/.impeccable/review/
+.impeccable/history/
+**/.impeccable/hook.*.json
+**/skills/impeccable/scripts/bin/

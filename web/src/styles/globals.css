@@ -1,0 +1,123 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-*: initial;
+  --color-ground: #f6f8fb;
+  --color-surface: #ffffff;
+  --color-band: #edf1f7;
+  --color-line: #dde4ee;
+  --color-control: #6f7d93;
+  --color-ink: #17233a;
+  --color-muted: #54627a;
+  --color-primary: #1f5fbf;
+  --color-primary-hover: #174a97;
+  --color-primary-tint: #e8f0fc;
+  --color-on-primary: #ffffff;
+  --color-pending: #ffe3a3;
+  --color-pending-tint: #fff8e8;
+  --color-danger: #b42318;
+  --color-danger-hover: #8c1a12;
+  --color-danger-tint: #fdf1f0;
+
+  --text-*: initial;
+  --text-sm: 0.8125rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: 0.9375rem;
+  --text-base--line-height: 1.5rem;
+  --text-lg: 1.0625rem;
+  --text-lg--line-height: 1.625rem;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.75rem;
+  --text-2xl: 1.75rem;
+  --text-2xl--line-height: 2.25rem;
+
+  --radius-*: initial;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --shadow-*: initial;
+  --shadow-float: 0 8px 24px rgb(23 35 58 / 0.16);
+
+  --default-transition-duration: 180ms;
+  --default-transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist), sans-serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    accent-color: var(--color-primary);
+    caret-color: var(--color-primary);
+    scrollbar-color: var(--color-control) transparent;
+  }
+
+  body {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  button:not(:disabled, [aria-disabled='true']) {
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after,
+    ::backdrop {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+    }
+  }
+}
+
+/* Keeps content in one column with the same gutters on every page. */
+@utility page-grid {
+  --page-gutter: 1rem;
+  display: grid;
+  grid-template-columns:
+    minmax(var(--page-gutter), 1fr) [content-start] minmax(0, 86rem)
+    [content-end] minmax(var(--page-gutter), 1fr);
+
+  & > * {
+    grid-column: content;
+  }
+
+  @media (width >= 40rem) {
+    --page-gutter: 1.5rem;
+  }
+
+  @media (width >= 64rem) {
+    --page-gutter: 2.5rem;
+  }
+}
+
+@utility link {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+}

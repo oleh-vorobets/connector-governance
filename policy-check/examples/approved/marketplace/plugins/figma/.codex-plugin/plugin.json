@@ -1,0 +1,10 @@
+{
+  "name": "figma",
+  "version": "1.0.0",
+  "description": "Figma connector approved by your administrator.",
+  "interface": {
+    "displayName": "Figma",
+    "shortDescription": "Connect to Figma",
+    "category": "Creativity"
+  }
+}

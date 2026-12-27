@@ -1,0 +1,4 @@
+{
+  "serverUrl": "https://connectors.example.com",
+  "enrollmentKey": "replace-with-the-ENROLLMENT_KEY-of-your-server"
+}

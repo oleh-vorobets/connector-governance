@@ -1,0 +1,3 @@
+[marketplaces.approved]
+source_type = "local"
+source = "/etc/codex/marketplace"

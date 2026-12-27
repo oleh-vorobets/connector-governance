@@ -1,0 +1,451 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-27T20:05:18+00:00",
+  "title": "Design System: Connector Governance",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Page",
+        "canonical": "#f6f8fb",
+        "tonalRamp": [
+          "oklch(15% 0.002 258)",
+          "oklch(27% 0.003 258)",
+          "oklch(38% 0.005 258)",
+          "oklch(50% 0.005 258)",
+          "oklch(61% 0.005 258)",
+          "oklch(73% 0.004 258)",
+          "oklch(84% 0.002 258)",
+          "oklch(95% 0.001 258)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(50% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(73% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "band": {
+        "role": "neutral",
+        "displayName": "Band",
+        "canonical": "#edf1f7",
+        "tonalRamp": [
+          "oklch(15% 0.005 258)",
+          "oklch(27% 0.007 258)",
+          "oklch(38% 0.009 258)",
+          "oklch(50% 0.009 258)",
+          "oklch(61% 0.009 258)",
+          "oklch(73% 0.007 258)",
+          "oklch(84% 0.005 258)",
+          "oklch(95% 0.002 258)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#dde4ee",
+        "tonalRamp": [
+          "oklch(15% 0.008 257)",
+          "oklch(27% 0.012 257)",
+          "oklch(38% 0.016 257)",
+          "oklch(50% 0.016 257)",
+          "oklch(61% 0.016 257)",
+          "oklch(73% 0.012 257)",
+          "oklch(84% 0.008 257)",
+          "oklch(95% 0.003 257)"
+        ]
+      },
+      "control": {
+        "role": "neutral",
+        "displayName": "Control Edge",
+        "canonical": "#6f7d93",
+        "tonalRamp": [
+          "oklch(15% 0.019 259)",
+          "oklch(27% 0.028 259)",
+          "oklch(38% 0.038 259)",
+          "oklch(50% 0.038 259)",
+          "oklch(61% 0.038 259)",
+          "oklch(73% 0.030 259)",
+          "oklch(84% 0.019 259)",
+          "oklch(95% 0.008 259)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#17233a",
+        "tonalRamp": [
+          "oklch(15% 0.023 263)",
+          "oklch(27% 0.035 263)",
+          "oklch(38% 0.047 263)",
+          "oklch(50% 0.047 263)",
+          "oklch(61% 0.047 263)",
+          "oklch(73% 0.037 263)",
+          "oklch(84% 0.023 263)",
+          "oklch(95% 0.009 263)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#54627a",
+        "tonalRamp": [
+          "oklch(15% 0.021 261)",
+          "oklch(27% 0.032 261)",
+          "oklch(38% 0.042 261)",
+          "oklch(50% 0.042 261)",
+          "oklch(61% 0.042 261)",
+          "oklch(73% 0.034 261)",
+          "oklch(84% 0.021 261)",
+          "oklch(95% 0.008 261)"
+        ]
+      },
+      "primary": {
+        "role": "primary",
+        "displayName": "Blue",
+        "canonical": "#1f5fbf",
+        "tonalRamp": [
+          "oklch(15% 0.082 259)",
+          "oklch(27% 0.123 259)",
+          "oklch(38% 0.164 259)",
+          "oklch(50% 0.164 259)",
+          "oklch(61% 0.164 259)",
+          "oklch(73% 0.131 259)",
+          "oklch(84% 0.082 259)",
+          "oklch(95% 0.033 259)"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Blue Hover",
+        "canonical": "#174a97",
+        "tonalRamp": [
+          "oklch(15% 0.069 259)",
+          "oklch(27% 0.103 259)",
+          "oklch(38% 0.137 259)",
+          "oklch(50% 0.137 259)",
+          "oklch(61% 0.137 259)",
+          "oklch(73% 0.110 259)",
+          "oklch(84% 0.069 259)",
+          "oklch(95% 0.027 259)"
+        ]
+      },
+      "primary-tint": {
+        "role": "primary",
+        "displayName": "Pale Blue",
+        "canonical": "#e8f0fc",
+        "tonalRamp": [
+          "oklch(15% 0.009 258)",
+          "oklch(27% 0.014 258)",
+          "oklch(38% 0.018 258)",
+          "oklch(50% 0.018 258)",
+          "oklch(61% 0.018 258)",
+          "oklch(73% 0.015 258)",
+          "oklch(84% 0.009 258)",
+          "oklch(95% 0.004 258)"
+        ]
+      },
+      "on-primary": {
+        "role": "primary",
+        "displayName": "Text on Blue",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(50% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(73% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "pending": {
+        "role": "secondary",
+        "displayName": "Amber",
+        "canonical": "#ffe3a3",
+        "tonalRamp": [
+          "oklch(15% 0.043 87)",
+          "oklch(27% 0.065 87)",
+          "oklch(38% 0.087 87)",
+          "oklch(50% 0.087 87)",
+          "oklch(61% 0.087 87)",
+          "oklch(73% 0.069 87)",
+          "oklch(84% 0.043 87)",
+          "oklch(95% 0.017 87)"
+        ]
+      },
+      "pending-tint": {
+        "role": "secondary",
+        "displayName": "Pale Amber",
+        "canonical": "#fff8e8",
+        "tonalRamp": [
+          "oklch(15% 0.011 87)",
+          "oklch(27% 0.017 87)",
+          "oklch(38% 0.022 87)",
+          "oklch(50% 0.022 87)",
+          "oklch(61% 0.022 87)",
+          "oklch(73% 0.018 87)",
+          "oklch(84% 0.011 87)",
+          "oklch(95% 0.004 87)"
+        ]
+      },
+      "danger": {
+        "role": "tertiary",
+        "displayName": "Red",
+        "canonical": "#b42318",
+        "tonalRamp": [
+          "oklch(15% 0.091 30)",
+          "oklch(27% 0.137 30)",
+          "oklch(38% 0.182 30)",
+          "oklch(50% 0.182 30)",
+          "oklch(61% 0.182 30)",
+          "oklch(73% 0.146 30)",
+          "oklch(84% 0.091 30)",
+          "oklch(95% 0.036 30)"
+        ]
+      },
+      "danger-hover": {
+        "role": "tertiary",
+        "displayName": "Red Hover",
+        "canonical": "#8c1a12",
+        "tonalRamp": [
+          "oklch(15% 0.075 29)",
+          "oklch(27% 0.113 29)",
+          "oklch(38% 0.150 29)",
+          "oklch(50% 0.150 29)",
+          "oklch(61% 0.150 29)",
+          "oklch(73% 0.120 29)",
+          "oklch(84% 0.075 29)",
+          "oklch(95% 0.030 29)"
+        ]
+      },
+      "danger-tint": {
+        "role": "tertiary",
+        "displayName": "Pale Red",
+        "canonical": "#fdf1f0",
+        "tonalRamp": [
+          "oklch(15% 0.007 23)",
+          "oklch(27% 0.010 23)",
+          "oklch(38% 0.013 23)",
+          "oklch(50% 0.013 23)",
+          "oklch(61% 0.013 23)",
+          "oklch(73% 0.010 23)",
+          "oklch(84% 0.007 23)",
+          "oklch(95% 0.003 23)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "2xl": {
+        "displayName": "Headline",
+        "purpose": "Page titles."
+      },
+      "xl": {
+        "displayName": "Title",
+        "purpose": "Dialog and empty-state titles, and version numbers in the history."
+      },
+      "lg": {
+        "displayName": "Lead",
+        "purpose": "The product name, and row names on narrow screens."
+      },
+      "base": {
+        "displayName": "Body",
+        "purpose": "Table values and running text."
+      },
+      "sm": {
+        "displayName": "Label",
+        "purpose": "Explanations, column headings, and notes."
+      }
+    },
+    "shadows": [
+      {
+        "name": "float",
+        "value": "0 8px 24px rgb(23 35 58 / 0.16)",
+        "purpose": "The dialog and the draft bar."
+      }
+    ],
+    "motion": [
+      {
+        "name": "duration-default",
+        "value": "180ms",
+        "purpose": "State changes."
+      },
+      {
+        "name": "ease-default",
+        "value": "cubic-bezier(0.2, 0, 0, 1)",
+        "purpose": "State changes."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action of a view.",
+      "html": "<button class=\"ds-button-primary\">Review and publish</button>",
+      "css": ".ds-button-primary { font-family: var(--font-geist, Geist), sans-serif; font-size: 15px; line-height: 24px; font-variant-numeric: tabular-nums; box-sizing: border-box; min-height: 40px; padding: 0 16px; border: 1px solid var(--color-primary, #1f5fbf); border-radius: 6px; background: var(--color-primary, #1f5fbf); color: var(--color-on-primary, #ffffff); font-weight: 600; cursor: pointer; transition: background-color 180ms cubic-bezier(0.2, 0, 0, 1), border-color 180ms cubic-bezier(0.2, 0, 0, 1), color 180ms cubic-bezier(0.2, 0, 0, 1); } .ds-button-primary:hover { background: var(--color-primary-hover, #174a97); border-color: var(--color-primary-hover, #174a97); } .ds-button-primary:active { transform: translateY(1px); } .ds-button-primary:focus-visible { outline: 2px solid var(--color-primary, #1f5fbf); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "The other choice beside a main action.",
+      "html": "<button class=\"ds-button-secondary\">Cancel</button>",
+      "css": ".ds-button-secondary { font-family: var(--font-geist, Geist), sans-serif; font-size: 15px; line-height: 24px; font-variant-numeric: tabular-nums; box-sizing: border-box; min-height: 40px; padding: 0 16px; border: 1px solid var(--color-control, #6f7d93); border-radius: 6px; background: var(--color-surface, #ffffff); color: var(--color-ink, #17233a); font-weight: 600; cursor: pointer; transition: background-color 180ms cubic-bezier(0.2, 0, 0, 1), border-color 180ms cubic-bezier(0.2, 0, 0, 1), color 180ms cubic-bezier(0.2, 0, 0, 1); } .ds-button-secondary:hover { background: var(--color-band, #edf1f7); border-color: var(--color-ink, #17233a); } .ds-button-secondary:active { transform: translateY(1px); } .ds-button-secondary:focus-visible { outline: 2px solid var(--color-primary, #1f5fbf); outline-offset: 2px; }"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "An action repeated in every row, or discarding changes.",
+      "html": "<button class=\"ds-button-quiet\">Remove</button>",
+      "css": ".ds-button-quiet { font-family: var(--font-geist, Geist), sans-serif; font-size: 15px; line-height: 24px; font-variant-numeric: tabular-nums; box-sizing: border-box; min-height: 40px; padding: 0 16px; border: 1px solid transparent; border-radius: 6px; background: transparent; color: var(--color-ink, #17233a); font-weight: 600; cursor: pointer; transition: background-color 180ms cubic-bezier(0.2, 0, 0, 1), border-color 180ms cubic-bezier(0.2, 0, 0, 1), color 180ms cubic-bezier(0.2, 0, 0, 1); text-decoration: underline; text-decoration-color: var(--color-control, #6f7d93); text-underline-offset: 4px; } .ds-button-quiet:hover { background: var(--color-band, #edf1f7); border-color: transparent; text-decoration-color: var(--color-ink, #17233a); } .ds-button-quiet:active { transform: translateY(1px); } .ds-button-quiet:focus-visible { outline: 2px solid var(--color-primary, #1f5fbf); outline-offset: 2px; }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Confirms a destructive action inside its dialog.",
+      "html": "<button class=\"ds-button-danger\">Remove computer</button>",
+      "css": ".ds-button-danger { font-family: var(--font-geist, Geist), sans-serif; font-size: 15px; line-height: 24px; font-variant-numeric: tabular-nums; box-sizing: border-box; min-height: 40px; padding: 0 16px; border: 1px solid var(--color-danger, #b42318); border-radius: 6px; background: var(--color-danger, #b42318); color: var(--color-on-primary, #ffffff); font-weight: 600; cursor: pointer; transition: background-color 180ms cubic-bezier(0.2, 0, 0, 1), border-color 180ms cubic-bezier(0.2, 0, 0, 1), color 180ms cubic-bezier(0.2, 0, 0, 1); } .ds-button-danger:hover { background: var(--color-danger-hover, #8c1a12); border-color: var(--color-danger-hover, #8c1a12); } .ds-button-danger:active { transform: translateY(1px); } .ds-button-danger:focus-visible { outline: 2px solid var(--color-primary, #1f5fbf); outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "text-field",
+      "description": "A form field with a visible label.",
+      "html": "<label class=\"ds-field\">Email<input class=\"ds-input\" type=\"email\"></label>",
+      "css": ".ds-field { font-family: var(--font-geist, Geist), sans-serif; font-size: 15px; line-height: 24px; font-variant-numeric: tabular-nums; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px; color: var(--color-ink, #17233a); font-weight: 600; } .ds-input { font-family: var(--font-geist, Geist), sans-serif; font-size: 15px; line-height: 24px; font-variant-numeric: tabular-nums; box-sizing: border-box; width: 100%; min-height: 44px; padding: 0 12px; border: 1px solid var(--color-control, #6f7d93); border-radius: 6px; background: var(--color-surface, #ffffff); color: var(--color-ink, #17233a); transition: border-color 180ms cubic-bezier(0.2, 0, 0, 1); } .ds-input:hover, .ds-input:active { border-color: var(--color-ink, #17233a); } .ds-input:focus-visible { outline: 2px solid var(--color-primary, #1f5fbf); outline-offset: 2px; }"
+    },
+    {
+      "name": "Status Filter",
+      "kind": "chip",
+      "refersTo": "filter-selected",
+      "description": "One choice in a row of filters. Sample counts are synthetic.",
+      "html": "<nav class=\"ds-filters\"><a class=\"ds-filter ds-filter-on\" href=\"#\" aria-current=\"true\">All <b>13</b></a><a class=\"ds-filter\" href=\"#\"><span class=\"ds-mark ds-failed\" aria-hidden=\"true\"><svg viewBox=\"0 0 12 12\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 2.5v4M6 9.5v.01\"/></svg></span>Failed <b>2</b></a><a class=\"ds-filter\" href=\"#\"><span class=\"ds-mark ds-silent\" aria-hidden=\"true\"></span>Silent <b>2</b></a></nav>",
+      "css": ".ds-filters { display: flex; flex-wrap: wrap; gap: 8px; } .ds-filter { font-family: var(--font-geist, Geist), sans-serif; font-size: 15px; line-height: 24px; font-variant-numeric: tabular-nums; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 12px; border: 1px solid var(--color-line, #dde4ee); border-radius: 6px; background: var(--color-surface, #ffffff); color: var(--color-ink, #17233a); text-decoration: none; transition: background-color 180ms cubic-bezier(0.2, 0, 0, 1), border-color 180ms cubic-bezier(0.2, 0, 0, 1), color 180ms cubic-bezier(0.2, 0, 0, 1); } .ds-filter b { font-weight: 600; } .ds-filter:hover, .ds-filter:active { border-color: var(--color-control, #6f7d93); } .ds-filter.ds-filter-on { border-color: var(--color-primary, #1f5fbf); background: var(--color-primary-tint, #e8f0fc); color: var(--color-primary, #1f5fbf); font-weight: 600; } .ds-filter:focus-visible { outline: 2px solid var(--color-primary, #1f5fbf); outline-offset: 2px; } .ds-mark { box-sizing: border-box; display: inline-flex; flex-shrink: 0; align-items: center; justify-content: center; width: 18px; height: 18px; border: 2px solid var(--color-control, #6f7d93); border-radius: 9999px; color: var(--color-on-primary, #ffffff); } .ds-confirmed { background: var(--color-primary, #1f5fbf); border-color: var(--color-primary, #1f5fbf); } .ds-outstanding { background: var(--color-surface, #ffffff); } .ds-failed { background: var(--color-danger, #b42318); border-color: var(--color-danger, #b42318); } .ds-silent { border-style: dashed; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "description": "Tabs in the white bar; the current page is blue and underlined.",
+      "html": "<nav class=\"ds-bar\"><a class=\"ds-nav ds-nav-on\" href=\"#\" aria-current=\"page\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0V8ZM12 17v4\"/></svg>Connectors</a><a class=\"ds-nav\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 5h18v11H3zM8.5 20h7M12 16v4\"/></svg>Computers</a></nav>",
+      "css": ".ds-bar { display: flex; gap: 4px; padding: 0 16px; border-bottom: 1px solid var(--color-line, #dde4ee); background: var(--color-surface, #ffffff); } .ds-nav { font-family: var(--font-geist, Geist), sans-serif; font-size: 15px; line-height: 24px; font-variant-numeric: tabular-nums; box-sizing: border-box; display: flex; align-items: center; gap: 8px; min-height: 64px; padding: 0 12px; border-block: 2px solid transparent; color: var(--color-muted, #54627a); font-weight: 500; text-decoration: none; transition: color 180ms cubic-bezier(0.2, 0, 0, 1), border-color 180ms cubic-bezier(0.2, 0, 0, 1); } .ds-nav:hover, .ds-nav:active { color: var(--color-ink, #17233a); border-bottom-color: var(--color-control, #6f7d93); } .ds-nav.ds-nav-on { color: var(--color-primary, #1f5fbf); border-bottom-color: var(--color-primary, #1f5fbf); } .ds-nav:focus-visible { outline: 2px solid var(--color-primary, #1f5fbf); outline-offset: 2px; }"
+    },
+    {
+      "name": "Switch",
+      "kind": "custom",
+      "refersTo": "unpublished-tag",
+      "description": "Approves or blocks a connector, with the state in words and a tag while it is unpublished.",
+      "html": "<div class=\"ds-state\"><button class=\"ds-switch\" role=\"switch\" aria-checked=\"true\" aria-label=\"Example connector\"><span class=\"ds-track\"><span class=\"ds-thumb\"></span></span>Will be approved</button><span class=\"ds-tag\">Not published</span></div>",
+      "css": ".ds-state { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 12px 16px; background: var(--color-pending-tint, #fff8e8); } .ds-switch { font-family: var(--font-geist, Geist), sans-serif; font-size: 15px; line-height: 24px; font-variant-numeric: tabular-nums; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; min-height: 32px; padding: 0; border: 0; border-radius: 6px; background: transparent; color: var(--color-primary, #1f5fbf); font-weight: 600; cursor: pointer; } .ds-track { box-sizing: border-box; display: flex; align-items: center; width: 42px; height: 24px; padding: 0 2px; border: 2px solid var(--color-primary, #1f5fbf); border-radius: 9999px; background: var(--color-primary, #1f5fbf); transition: background-color 180ms cubic-bezier(0.2, 0, 0, 1); } .ds-switch:hover .ds-track, .ds-switch:active .ds-track { background: var(--color-primary-hover, #174a97); } .ds-thumb { width: 16px; height: 16px; border-radius: 9999px; background: var(--color-on-primary, #ffffff); transform: translateX(16px); } .ds-tag { font-family: var(--font-geist, Geist), sans-serif; font-size: 15px; line-height: 24px; font-variant-numeric: tabular-nums; box-sizing: border-box; padding: 0 10px; border-radius: 9999px; background: var(--color-pending, #ffe3a3); color: var(--color-ink, #17233a); font-size: 13px; line-height: 20px; font-weight: 600; } .ds-switch:focus-visible { outline: 2px solid var(--color-primary, #1f5fbf); outline-offset: 2px; }"
+    },
+    {
+      "name": "Policy Sentence and Coverage Strip",
+      "kind": "custom",
+      "description": "The exact numbers in words, above a bar with one part per computer. Sample data is synthetic.",
+      "html": "<div class=\"ds-policy\"><p class=\"ds-sentence\">Version 14 is in force on 7 of 13 computers. <a class=\"ds-attention\" href=\"#\">6 need attention</a>: 2 outstanding, 2 reported a failure, 2 silent for over 24 hours.</p><div class=\"ds-strip\" aria-hidden=\"true\"><span class=\"ds-part-confirmed\"></span><span class=\"ds-part-confirmed\"></span><span class=\"ds-part-confirmed\"></span><span class=\"ds-part-confirmed\"></span><span class=\"ds-part-confirmed\"></span><span class=\"ds-part-confirmed\"></span><span class=\"ds-part-confirmed\"></span><span class=\"ds-part-outstanding\"></span><span class=\"ds-part-outstanding\"></span><span class=\"ds-part-failed\"></span><span class=\"ds-part-failed\"></span><span class=\"ds-part-silent\"></span><span class=\"ds-part-silent\"></span></div></div>",
+      "css": ".ds-policy { font-family: var(--font-geist, Geist), sans-serif; font-size: 15px; line-height: 24px; font-variant-numeric: tabular-nums; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 16px; background: var(--color-ground, #f6f8fb); color: var(--color-muted, #54627a); } .ds-sentence { max-width: 768px; margin: 0; } .ds-attention { color: var(--color-ink, #17233a); font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; } .ds-attention:hover, .ds-attention:active { text-decoration-thickness: 4px; } .ds-strip { display: flex; gap: 2px; height: 8px; overflow: hidden; border-radius: 9999px; } .ds-strip span { box-sizing: border-box; flex: 1 0 0; min-width: 2px; transition: background-color 180ms cubic-bezier(0.2, 0, 0, 1); } .ds-part-confirmed { background: var(--color-primary, #1f5fbf); } .ds-part-outstanding { background: rgb(111 125 147 / 0.45); } .ds-part-failed { background: var(--color-danger, #b42318); } .ds-part-silent { border: 1px solid var(--color-control, #6f7d93); background: var(--color-surface, #ffffff); } .ds-attention:focus-visible { outline: 2px solid var(--color-primary, #1f5fbf); outline-offset: 2px; }"
+    },
+    {
+      "name": "Computer Table",
+      "kind": "custom",
+      "refersTo": "table",
+      "description": "Published and confirmed side by side; a missing confirmation is pale amber. Sample data is synthetic.",
+      "html": "<div class=\"ds-box\"><table class=\"ds-table\"><thead><tr><th>Computer</th><th>Status</th><th>Published</th><th>Confirmed</th></tr></thead><tbody><tr><td><b>SAMPLE-01</b></td><td><span class=\"ds-status\"><span class=\"ds-mark ds-outstanding\" aria-hidden=\"true\"></span>Outstanding</span></td><td>Dec 27, 2026, 2:00 PM</td><td class=\"ds-missing\">Not confirmed</td></tr><tr><td><b>SAMPLE-02</b></td><td><span class=\"ds-status ds-ok\"><span class=\"ds-mark ds-confirmed\" aria-hidden=\"true\"><svg viewBox=\"0 0 12 12\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m2.5 6.3 2.4 2.4 4.6-5\"/></svg></span>Confirmed</span></td><td>Dec 27, 2026, 2:00 PM</td><td>Dec 27, 2026, 2:10 PM</td></tr></tbody></table></div>",
+      "css": ".ds-box { overflow: clip; border: 1px solid var(--color-line, #dde4ee); border-radius: 8px; background: var(--color-surface, #ffffff); } .ds-table { font-family: var(--font-geist, Geist), sans-serif; font-size: 15px; line-height: 24px; font-variant-numeric: tabular-nums; box-sizing: border-box; width: 100%; border-collapse: separate; border-spacing: 0; color: var(--color-ink, #17233a); } .ds-table th { height: 44px; padding: 0 16px; border-bottom: 1px solid var(--color-line, #dde4ee); color: var(--color-muted, #54627a); font-size: 13px; line-height: 20px; font-weight: 600; text-align: left; } .ds-table td { box-sizing: border-box; height: 64px; padding: 12px 16px; border-bottom: 1px solid var(--color-line, #dde4ee); } .ds-table tr:last-child td { border-bottom: 0; } .ds-table b { font-weight: 600; } .ds-table .ds-missing { background: var(--color-pending-tint, #fff8e8); font-weight: 500; } .ds-status { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; } .ds-ok { color: var(--color-primary, #1f5fbf); } .ds-mark { box-sizing: border-box; display: inline-flex; flex-shrink: 0; align-items: center; justify-content: center; width: 18px; height: 18px; border: 2px solid var(--color-control, #6f7d93); border-radius: 9999px; color: var(--color-on-primary, #ffffff); } .ds-confirmed { background: var(--color-primary, #1f5fbf); border-color: var(--color-primary, #1f5fbf); } .ds-outstanding { background: var(--color-surface, #ffffff); } .ds-failed { background: var(--color-danger, #b42318); border-color: var(--color-danger, #b42318); } .ds-silent { border-style: dashed; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Calm Blue",
+    "overview": "A quiet, businesslike tool for healthcare IT administrators. The table is the product. A white bar and white boxes sit on a pale blue-grey page, and color appears only where it says something. The familiar admin conventions are deliberate: the user chose them over four more expressive options.",
+    "keyCharacteristics": [
+      "White surfaces with hairline borders on a pale page; light scheme only.",
+      "State told in one sentence, drawn as a thin bar, then listed in a table.",
+      "Blue for in force or pressable, amber for not in force yet, red for failures.",
+      "One typeface with tabular numerals, in English and Ukrainian."
+    ],
+    "rules": [
+      {
+        "name": "The Not In Force Yet Rule",
+        "body": "Amber marks only an unpublished choice or a missing confirmation. It is never a general warning.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Blue Rule",
+        "body": "Blue means in force or pressable, and there is no second accent. Approved rows are not tinted: the switch and its words say enough.",
+        "section": "colors"
+      },
+      {
+        "name": "The Blocked Is Normal Rule",
+        "body": "Blocked is the normal state, so it is neutral: a plain row, an outlined switch, and muted or ink text. It is never red.",
+        "section": "colors"
+      },
+      {
+        "name": "The Second Signal Rule",
+        "body": "No status is told by color alone. Each has its own mark or icon and a word beside it.",
+        "section": "colors"
+      },
+      {
+        "name": "The Labelled Block Rule",
+        "body": "Below 1024px every table row becomes a block of labelled values, in two columns from 640px. On the connectors page the switch comes right under the name. No column is dropped, and tables do not scroll sideways.",
+        "section": "layout"
+      },
+      {
+        "name": "The Resting Flat Rule",
+        "body": "A surface in the page flow has a border and no shadow. Only a layer that covers other content gets the shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Strip And Sentence Rule",
+        "body": "The strip is hidden from screen readers, so it never stands without the sentence. It has one part per computer up to 60, then one part per status, sized by its share. A part keeps its place and changes its look when a computer confirms.",
+        "section": "components"
+      },
+      {
+        "name": "The Published And Confirmed Rule",
+        "body": "Published and confirmed stand side by side in a computer's row. Until the computer confirms the current version, the second cell is pale amber and says \"Not confirmed\". An older version does not count.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do use the tokens in `web/src/styles/globals.css`; Tailwind's own colors, text sizes, radii, and shadows are switched off.",
+      "Do check layouts in both English and Ukrainian."
+    ],
+    "donts": [
+      "Don't use amber (#ffe3a3, #fff8e8) for anything already in force.",
+      "Don't use red (#b42318) for blocked connectors or silent computers.",
+      "Don't tint approved rows or add a second accent color.",
+      "Don't put a shadow on a surface that rests in the page."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "38bfafefd52670095889218a265528edcc725a55f9159f4bed64ee82408a0363"
+  }
+}

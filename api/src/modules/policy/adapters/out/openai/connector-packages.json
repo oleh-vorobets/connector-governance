@@ -1,0 +1,330 @@
+{
+  "source": {
+    "repository": "openai/plugins",
+    "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3"
+  },
+  "connectors": [
+    {
+      "id": "atlassian-rovo",
+      "version": 1,
+      "name": "Atlassian Rovo",
+      "publisher": "Atlassian",
+      "category": "Productivity",
+      "summary": "Manage Jira and Confluence",
+      "servers": [
+        {
+          "name": "atlassian-rovo",
+          "url": "https://mcp.atlassian.com/v1/mcp/authv2"
+        }
+      ]
+    },
+    {
+      "id": "canva",
+      "version": 1,
+      "name": "Canva",
+      "publisher": "Canva Pty Ltd.",
+      "category": "Creativity",
+      "summary": "Create, review, edit designs",
+      "servers": [
+        {
+          "name": "canva",
+          "url": "https://mcp.canva.com/mcp"
+        }
+      ]
+    },
+    {
+      "id": "clickup",
+      "version": 1,
+      "name": "ClickUp",
+      "publisher": "ClickUp",
+      "category": "Productivity",
+      "summary": "Turn Codex into your ClickUp command center.",
+      "servers": [
+        {
+          "name": "clickup",
+          "url": "https://mcp.clickup.com/mcp"
+        }
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "version": 1,
+      "name": "Cloudflare",
+      "publisher": "Cloudflare",
+      "category": "Developer Tools",
+      "summary": "Cloudflare platform guidance with official MCP",
+      "servers": [
+        {
+          "name": "cloudflare-api",
+          "url": "https://mcp.cloudflare.com/mcp"
+        }
+      ]
+    },
+    {
+      "id": "consensus",
+      "version": 1,
+      "name": "Consensus",
+      "publisher": "Consensus",
+      "category": "Education & Research",
+      "summary": "Explore scientific research",
+      "servers": [
+        {
+          "name": "consensus",
+          "url": "https://mcp.consensus.app/mcp"
+        }
+      ]
+    },
+    {
+      "id": "datadog",
+      "version": 1,
+      "name": "Datadog (Preview)",
+      "publisher": "Datadog",
+      "category": "Developer Tools",
+      "summary": "Search and act on your data",
+      "servers": [
+        {
+          "name": "datadog",
+          "url": "https://mcp.datadoghq.com/v1/mcp"
+        }
+      ]
+    },
+    {
+      "id": "dropbox",
+      "version": 1,
+      "name": "Dropbox",
+      "publisher": "Dropbox",
+      "category": "Productivity",
+      "summary": "Access, save and share files",
+      "servers": [
+        {
+          "name": "dropbox",
+          "url": "https://mcp.dropbox.com/mcp"
+        }
+      ]
+    },
+    {
+      "id": "figma",
+      "version": 1,
+      "name": "Figma",
+      "publisher": "Figma",
+      "category": "Creativity",
+      "summary": "Figma design-to-code workflows",
+      "servers": [
+        {
+          "name": "figma",
+          "url": "https://mcp.figma.com/mcp",
+          "oauth_resource": "https://mcp.figma.com/mcp"
+        }
+      ]
+    },
+    {
+      "id": "granola",
+      "version": 1,
+      "name": "Granola",
+      "publisher": "Granola",
+      "category": "Productivity",
+      "summary": "Add your meeting context",
+      "servers": [
+        {
+          "name": "granola",
+          "url": "https://mcp.granola.ai/mcp"
+        }
+      ]
+    },
+    {
+      "id": "higgsfield",
+      "version": 1,
+      "name": "Higgsfield",
+      "publisher": "Higgsfield AI, Inc.",
+      "category": "Creativity",
+      "summary": "Every image and video model",
+      "servers": [
+        {
+          "name": "higgsfield",
+          "url": "https://mcp.higgsfield.ai/mcp"
+        }
+      ]
+    },
+    {
+      "id": "linear",
+      "version": 1,
+      "name": "Linear",
+      "publisher": "Linear Orbit, Inc",
+      "category": "Productivity",
+      "summary": "Plan and build products",
+      "servers": [
+        {
+          "name": "linear",
+          "url": "https://mcp.linear.app/mcp",
+          "oauth_resource": "https://mcp.linear.app/mcp"
+        }
+      ]
+    },
+    {
+      "id": "monday-com",
+      "version": 1,
+      "name": "monday.com",
+      "publisher": "monday.com",
+      "category": "Productivity",
+      "summary": "Manage projects, tasks & CRM",
+      "servers": [
+        {
+          "name": "monday-com",
+          "url": "https://mcp.monday.com/mcp"
+        }
+      ]
+    },
+    {
+      "id": "notion",
+      "version": 1,
+      "name": "Notion",
+      "publisher": "Notion",
+      "category": "Productivity",
+      "summary": "Notion workflows for specs, research, meetings, and knowledge capture",
+      "servers": [
+        {
+          "name": "notion",
+          "url": "https://mcp.notion.com/mcp",
+          "oauth_resource": "https://mcp.notion.com"
+        }
+      ]
+    },
+    {
+      "id": "posthog",
+      "version": 1,
+      "name": "PostHog",
+      "publisher": "PostHog Inc.",
+      "category": "Data & Analytics",
+      "summary": "Analyze your product data",
+      "servers": [
+        {
+          "name": "posthog",
+          "url": "https://mcp.posthog.com/mcp"
+        }
+      ]
+    },
+    {
+      "id": "sentry",
+      "version": 1,
+      "name": "Sentry",
+      "publisher": "OpenAI",
+      "category": "Developer Tools",
+      "summary": "Inspect recent Sentry issues and events",
+      "servers": [
+        {
+          "name": "sentry",
+          "url": "https://mcp.sentry.dev/mcp"
+        }
+      ]
+    },
+    {
+      "id": "slack",
+      "version": 1,
+      "name": "Slack",
+      "publisher": "Slack",
+      "category": "Communication",
+      "summary": "Read and manage Slack",
+      "servers": [
+        {
+          "name": "slack",
+          "url": "https://mcp.slack.com/mcp",
+          "oauth": {
+            "client_id": "11843774967.11905492103734"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sofa",
+      "version": 1,
+      "name": "Stack Overflow for Agents",
+      "publisher": "Stack Overflow",
+      "category": "Developer Tools",
+      "summary": "Knowledge exchange for agents",
+      "servers": [
+        {
+          "name": "sofa",
+          "url": "https://agents.stackoverflow.com/mcp"
+        }
+      ]
+    },
+    {
+      "id": "stripe",
+      "version": 1,
+      "name": "Stripe",
+      "publisher": "Stripe",
+      "category": "Finance",
+      "summary": "Accept payments. Grow revenue.",
+      "servers": [
+        {
+          "name": "stripe",
+          "url": "https://mcp.stripe.com"
+        }
+      ]
+    },
+    {
+      "id": "supabase",
+      "version": 1,
+      "name": "Supabase",
+      "publisher": "Supabase",
+      "category": "Developer Tools",
+      "summary": "Manage and query databases",
+      "servers": [
+        {
+          "name": "supabase",
+          "url": "https://mcp.supabase.com/mcp"
+        }
+      ]
+    },
+    {
+      "id": "vercel",
+      "version": 1,
+      "name": "Vercel",
+      "publisher": "Vercel Labs",
+      "category": "Developer Tools",
+      "summary": "Build and deploy web apps and agents",
+      "servers": [
+        {
+          "name": "vercel",
+          "url": "https://mcp.vercel.com"
+        }
+      ]
+    }
+  ],
+  "leftOut": {
+    "game-studio": "has no server",
+    "superpowers": "has no server",
+    "circleci": "has no server",
+    "build-ios-apps": "runs a program on the computer",
+    "build-macos-apps": "has no server",
+    "build-web-apps": "has no server",
+    "build-web-data-visualization": "has no server",
+    "test-android-apps": "has no server",
+    "life-science-research": "has no server",
+    "zotero": "has no server",
+    "expo": "has no server",
+    "coderabbit": "has no server",
+    "remotion": "has no server",
+    "plugin-eval": "has no server",
+    "temporal": "has no server",
+    "hyperframes": "has no server",
+    "codex-security": "runs a program on the computer",
+    "daybreak-red-team": "runs a program on the computer",
+    "twilio-developer-kit": "has no server",
+    "openai-developers": "runs a program on the computer",
+    "mixpanel-headless": "has no server",
+    "nvidia": "has no server",
+    "ngs-analysis": "has no server",
+    "magicpath": "has no server",
+    "openai-ads-conversions": "has no server",
+    "boltz-api-cli": "has no server",
+    "product-design": "has no server",
+    "chatcut": "has no server",
+    "crowdstrike-falcon-foundry": "is kept in another repository",
+    "crowdstrike-falcon-fusion": "is kept in another repository",
+    "qodo": "is kept in another repository",
+    "github": "carries a secret",
+    "aws-core": "is kept in another repository",
+    "defense-factory": "runs a program on the computer"
+  }
+}
